@@ -128,10 +128,10 @@ export default function FeaturedProducts({
             <Sparkles className="w-3.5 h-3.5 text-brand-blue" />
             <span>Nossa Seleção Especial</span>
           </div>
-          <h2 id="products-title" className={`text-3xl md:text-4xl font-black mb-4 font-display tracking-tight uppercase ${
+          <h2 id="products-title" className={`text-3xl md:text-4xl font-black mb-4 font-display tracking-tight ${
             highContrast ? "text-yellow-300" : "text-stone-900"
           }`}>
-            Escolha o Modelo Perfeito para Sua Janela
+            Qual persiana combina com a sua janela?
           </h2>
           <p className="text-base text-slate-600 font-medium leading-relaxed">
             Nossos modelos campeões de vendas em Curitiba. Clique em <strong>Orçamento</strong> para falar com nossos consultores ou em <strong>Ficha Técnica</strong> para ver os detalhes de cada produto.
@@ -157,8 +157,8 @@ export default function FeaturedProducts({
               <span className="text-[10px] md:text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20 inline-block mb-1.5">
                 Catálogo Oficial
               </span>
-              <h3 className="text-xl md:text-2xl font-black font-display tracking-tight uppercase">
-                Acesse Nosso Catálogo Completo no WhatsApp
+              <h3 className="text-xl md:text-2xl font-black font-display tracking-tight">
+                Acesse nosso catálogo completo no WhatsApp
               </h3>
               <p className="text-stone-300 text-sm mt-1 max-w-xl font-medium">
                 Conheça todas as variações de tecidos, cores e opções de motorização inteligente diretamente no catálogo oficial Nova's Persianas.

@@ -18,7 +18,7 @@ export default function VideoSection({ activePage, highContrast }: VideoSectionP
 
     if (clean === "home" || clean === "") {
       return {
-        title: "Vídeo Institucional da Nova's Persianas Curitiba | Showroom e Fábrica no Hauer",
+        title: "Conheça nossa fábrica e showroom no Hauer",
         description: "Assista ao nosso vídeo oficial e veja os bastidores da fabricação própria de persianas sob medida em Curitiba. Mostramos em detalhe a alta qualidade das nossas cortinas rolô, romana, double vision, verticais e venezianas térmicas. Compre direto de fábrica com medição 100% gratuita no seu domicílio e as melhores facilidades de pagamento da região.",
         whatsAppMsg: "Olá! Assisti ao vídeo na página inicial e gostaria de solicitar um orçamento para persianas sob medida."
       };
@@ -162,20 +162,16 @@ export default function VideoSection({ activePage, highContrast }: VideoSectionP
     >
       <div className="max-w-6xl mx-auto px-4 md:px-6">
         
-        {/* Decorative badge */}
+        {/* Eyebrow badge */}
         <div className="flex justify-center mb-4">
-          <span className={`text-xs font-black tracking-widest uppercase px-3.5 py-1.5 rounded-full border ${
-            highContrast 
-              ? "bg-white text-black border-white" 
-              : "bg-brand-blue/10 text-brand-blue border-brand-blue/20"
-          }`}>
-            🎥 Apresentação em Vídeo
+          <span className="border-l-2 border-brand-blue pl-2 text-xs font-bold uppercase tracking-wider text-brand-blue">
+            APRESENTAÇÃO EM VÍDEO
           </span>
         </div>
 
         {/* Structured SEO Heading and Semantic description */}
         <div className="text-center max-w-3xl mx-auto mb-10 md:mb-12">
-          <h2 className={`text-2xl md:text-4xl font-black uppercase tracking-tight font-display mb-4 ${
+          <h2 className={`text-2xl md:text-4xl font-black tracking-tight font-display mb-4 ${
             highContrast ? "text-yellow-300" : "text-stone-900"
           }`}>
             {seoContent.title}

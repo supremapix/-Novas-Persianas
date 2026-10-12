@@ -143,10 +143,10 @@ export default function AboutSection({ highContrast }: AboutSectionProps) {
               <span>Nossa História</span>
             </div>
             
-            <h2 id="about-title" className={`text-3xl md:text-5xl font-black mb-6 font-display tracking-tight leading-tight uppercase ${
+            <h2 id="about-title" className={`text-3xl md:text-5xl font-black mb-6 font-display tracking-tight leading-tight ${
               highContrast ? "text-yellow-300" : "text-slate-900"
             }`}>
-              Mais de 20 anos de Tradição e Excelência em Curitiba
+              Duas décadas fazendo persiana em Curitiba
             </h2>
 
             <div className="text-base text-slate-600 font-medium space-y-4 leading-relaxed mb-8">

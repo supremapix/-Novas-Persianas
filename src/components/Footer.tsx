@@ -66,7 +66,7 @@ export default function Footer({
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.7, ease: "easeOut" }}
       id="footer"
-      className={`border-t-2 transition-colors duration-300 ${
+      className={`border-t-2 pb-24 md:pb-12 transition-colors duration-300 ${
         highContrast 
           ? "bg-black text-white border-white" 
           : "bg-gradient-to-b from-stone-900 via-stone-950 to-neutral-950 text-stone-200 border-brand-blue/20"

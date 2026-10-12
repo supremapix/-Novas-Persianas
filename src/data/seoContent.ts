@@ -582,7 +582,7 @@ export function generateSeoContent(route: string): PageMetadata {
     title = `Persianas no ${neighborhood.name} Curitiba | Sob Medida Nova's`;
     subtitle = `Projetos de cortinas e persianas personalizadas para residências e escritórios no ${neighborhood.name}`;
     description = `Procurando cortinas e persianas sob medida no bairro ${neighborhood.name} em Curitiba? A Nova's Persianas oferece medição com laser gratuita em domicílio, mostruários físicos e instalação sem sujeira.`;
-    heroImage = "https://www.neoflexpersianas.com.br/images/produto-02.webp";
+    heroImage = "https://img.novaspersianascuritiba.com.br/novas-persianas-double-vision.webp";
     
     intro = `Se você reside ou possui um empreendimento comercial no bairro ${neighborhood.name} em Curitiba, sabe a importância de contar com fornecedores locais de confiança. A Nova's Persianas oferece uma experiência completa e sem estresse para quem quer instalar persianas sob medida no ${neighborhood.name}. Nós enviamos um especialista técnico até o seu endereço para coletar as medidas milimetricamente e apresentar nossos catálogos de tecidos sem compromisso.`;
     
@@ -601,9 +601,9 @@ export function generateSeoContent(route: string): PageMetadata {
     subtitle = `Descubra a elegância, durabilidade e praticidade da ${product.name} sob medida para sua residência ou empresa`;
     description = `Adquira a autêntica ${product.name} em Curitiba diretamente da fábrica Nova's Persianas. Projetos personalizados com mostruário completo, medição grátis e até 1 ano de garantia de instalação.`;
     heroImage = productKey === "madeira" 
-      ? "https://71026.cdn.simplo7.net/static/71026/sku/persianas-persiana-madeira-persiana-horizontal-de-madeira-natural-branca-50mm-com-fita--p-1631664913801.jpg"
+      ? "https://img.novaspersianascuritiba.com.br/novas-persianas-caixa-box.webp"
       : productKey === "rolo" || productKey === "blackout"
-      ? "https://images.tcdn.com.br/img/img_prod/1175294/persiana_rolo_tela_solar_5_1_60m_x_1_60m_preto_bella_janela_6045_1_ef36aeb9847d26324b3f53fa5d6325f5.jpg"
+      ? "https://img.supremasite.com.br/persianas/blackout_rolo.jpg"
       : "https://img.novaspersianascuritiba.com.br/cortinas-e-persianas-novas.webp";
     
     intro = `A escolha pelo modelo de ${product.name} é excelente para quem valoriza ${product.description}. Conhecida também como ${product.synonym}, esta peça se destaca no mercado decorativo de Curitiba por proporcionar uma transição perfeita entre luminosidade natural e privacidade. Na Nova's Persianas, produzimos este modelo sob medida utilizando eixos de alumínio reforçado que evitam o desgaste do tecido nas laterais.`;

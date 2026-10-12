@@ -4,9 +4,9 @@
  */
 
 import React, { useState, useEffect } from "react";
-import { motion } from "motion/react";
 import { ChevronLeft, ChevronRight, MessageSquare, Eye } from "lucide-react";
 import { HERO_SLIDES } from "../data";
+import SafeImage from "./SafeImage";
 
 interface HeroProps {
   highContrast: boolean;
@@ -16,7 +16,6 @@ export default function Hero({ highContrast }: HeroProps) {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
 
-  // Slow auto-sliding (7 seconds) for comfortable reading, paused when hovering or playing is toggled off
   useEffect(() => {
     if (!isPlaying) return;
 
@@ -35,7 +34,6 @@ export default function Hero({ highContrast }: HeroProps) {
     setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
   };
 
-  // Scroll to products section smoothly
   const scrollToProducts = () => {
     const el = document.getElementById("modelos");
     if (el) {
@@ -58,10 +56,10 @@ export default function Hero({ highContrast }: HeroProps) {
       onMouseEnter={() => setIsPlaying(false)}
       onMouseLeave={() => setIsPlaying(true)}
     >
-      {/* Slides Container */}
-      <div className="relative h-[520px] sm:h-[550px] md:h-[580px] lg:h-[650px] w-full bg-stone-900">
+      <div className="relative h-[560px] sm:h-[580px] md:h-[580px] lg:h-[640px] w-full bg-stone-900">
         {HERO_SLIDES.map((slide, idx) => {
           const isActive = idx === currentSlide;
+          const isFirst = idx === 0;
           return (
             <div
               key={slide.id}
@@ -70,175 +68,114 @@ export default function Hero({ highContrast }: HeroProps) {
               }`}
               aria-hidden={!isActive}
             >
-              {/* Image with Dark overlay for High-Contrast text reading */}
-              <img
+              {/* Background image: eager loading for all slides, high fetchPriority for first slide */}
+              <SafeImage
                 src={slide.image}
-                alt="" // Decorative slide image, text describes slide context
-                referrerPolicy="no-referrer"
-                className="absolute inset-0 w-full h-full object-cover"
+                alt={slide.title}
+                loading="eager"
+                fetchPriority={isFirst ? "high" : undefined}
+                containerClassName="absolute inset-0 w-full h-full z-0"
+                className="w-full h-full object-cover scale-105 transition-transform duration-1000"
               />
-              <div className="absolute inset-0 bg-stone-950/70 flex items-center" />
 
-              {/* Slide Content */}
-              <div className="absolute inset-0 flex items-center">
-                <div className="max-w-4xl mx-auto px-6 text-center text-white w-full py-6 md:py-0">
-                  
-                  {/* Subtle Accent Tag */}
-                  <div className="inline-flex items-center gap-1.5 mb-4 md:mb-6 bg-brand-dark/95 text-brand-blue font-bold px-3 py-1 md:px-4 md:py-1.5 rounded-full text-[10px] md:text-xs uppercase tracking-wider border border-brand-blue/30 shadow-md">
-                    <span>★ +20 Anos de Liderança e Confiança em Curitiba</span>
-                  </div>
- 
-                  {/* Main Title - Display Font, wide, high-contrast, large size (SUA CASA, SEU ESTILO, NOSSA QUALIDADE!) */}
-                  <h1 className={`text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold md:font-black font-display tracking-tight leading-tight mb-4 md:mb-6 uppercase ${
-                    highContrast ? "text-yellow-300" : "text-white"
-                  }`}>
-                    {idx === 0 ? (
-                      <>
-                        Sua Casa, Seu Estilo, <span className="text-brand-blue text-glow">Nossa Qualidade!</span>
-                      </>
+              {/* Light overlay: gradient from left on desktop, soft dark overlay on mobile */}
+              <div className="absolute inset-0 z-10 bg-black/50 md:bg-transparent md:bg-gradient-to-r md:from-black/70 md:via-black/40 md:to-transparent" />
+
+              {/* Content overlay */}
+              <div className="absolute inset-0 z-20 flex items-center pb-12 md:pb-0">
+                <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-12 w-full">
+                  <div className="max-w-2xl text-center md:text-left mx-auto md:mx-0">
+                    
+                    <span className="inline-block text-xs font-bold tracking-widest text-brand-blue uppercase mb-3">
+                      Fábrica e Showroom no Hauer · Curitiba
+                    </span>
+
+                    {isFirst ? (
+                      <h1 className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black font-display tracking-tight leading-[1.15] mb-5 ${
+                        highContrast ? "text-yellow-300" : "text-white"
+                      }`}>
+                        {slide.title}
+                      </h1>
                     ) : (
-                      slide.title
+                      <p className={`text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black font-display tracking-tight leading-[1.15] mb-5 ${
+                        highContrast ? "text-yellow-300" : "text-white"
+                      }`}>
+                        {slide.title}
+                      </p>
                     )}
-                  </h1>
- 
-                  {/* Subtext description - large size, line height spaced for senior legibility */}
-                  <p className="text-xs sm:text-sm md:text-lg text-slate-300 font-medium max-w-2xl mx-auto mb-6 md:mb-10 leading-relaxed">
-                    Persianas sob medida com design moderno, materiais de alta qualidade e instalação especializada em Curitiba e Região Metropolitana.
-                  </p>
- 
-                  {/* LARGE CTA Buttons styled as elegant capsules matching the mockup */}
-                  {/* Elegant CTA Buttons - aligned side-by-side on mobile to optimize space and prevent layout cutoff */}
-                  <div className="flex flex-row justify-center items-center gap-2.5 md:gap-4 max-w-sm sm:max-w-none mx-auto w-full px-1">
-                    {slide.id === 1 ? (
-                      <>
-                        <a
-                          href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={`flex-1 sm:flex-none sm:w-auto px-3.5 py-2 md:px-6 md:py-2.5 rounded-xl font-black text-[10px] sm:text-xs tracking-wider shadow-xl flex items-center justify-center gap-1.5 hover:scale-105 transition-all duration-200 uppercase ${
-                            highContrast 
-                              ? "bg-yellow-400 text-black border-2 border-black" 
-                              : "bg-brand-blue text-white hover:bg-brand-blue-hover"
-                          }`}
-                          aria-label="Fale conosco via WhatsApp"
-                        >
-                          <MessageSquare className="w-3.5 h-3.5 shrink-0" />
-                          <span>Agendar</span>
-                        </a>
 
-                        <button
-                          onClick={scrollToProducts}
-                          className={`flex-1 sm:flex-none sm:w-auto px-3.5 py-2 md:px-6 md:py-2.5 rounded-xl font-black text-[10px] sm:text-xs tracking-wider shadow-xl flex items-center justify-center gap-1.5 cursor-pointer border-2 hover:scale-105 transition-all duration-200 uppercase ${
-                            highContrast 
-                              ? "bg-black text-yellow-400 border-yellow-400" 
-                              : "border-white text-white hover:bg-white hover:text-brand-dark"
-                          }`}
-                          aria-label="Ver Modelos de Persianas no Catálogo"
-                        >
-                          <Eye className="w-3.5 h-3.5 shrink-0" />
-                          <span>Modelos</span>
-                        </button>
-                      </>
-                    ) : (
+                    <p className="text-base sm:text-lg text-slate-200 font-medium leading-relaxed mb-8 max-w-xl mx-auto md:mx-0">
+                      {slide.description}
+                    </p>
+
+                    <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3.5 w-full max-w-sm sm:max-w-none mx-auto">
                       <a
-                        href={slide.ctaLink}
+                        href={slide.secondaryLink || "https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20gostaria%20de%20um%20orçamento"}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`w-full max-w-[200px] sm:w-auto px-4 py-2 md:px-6 md:py-2.5 rounded-xl font-black text-[10px] sm:text-xs tracking-wider shadow-xl flex items-center justify-center gap-1.5 cursor-pointer border-2 hover:scale-105 transition-all duration-200 uppercase ${
+                        className={`w-full sm:w-auto px-6 py-3.5 rounded-lg font-bold text-sm tracking-wide shadow-lg flex items-center justify-center gap-2 hover:scale-105 transition-all duration-200 min-h-[48px] ${
                           highContrast 
-                            ? "bg-yellow-400 text-black border-black" 
-                            : "bg-brand-blue hover:bg-brand-blue-hover text-white border-brand-blue"
+                            ? "bg-yellow-400 text-black border-2 border-black" 
+                            : "bg-brand-blue text-white hover:bg-brand-blue-hover"
                         }`}
-                        aria-label="Falar com especialista para agendar visita técnica"
+                        aria-label="Fale conosco via WhatsApp"
                       >
-                        <MessageSquare className="w-3.5 h-3.5 shrink-0" />
-                        <span>Agendar Visita</span>
+                        <MessageSquare className="w-4 h-4 shrink-0" />
+                        <span>Falar com especialista</span>
                       </a>
-                    )}
+
+                      <button
+                        onClick={scrollToProducts}
+                        className={`w-full sm:w-auto px-6 py-3.5 rounded-lg font-bold text-sm tracking-wide shadow-lg flex items-center justify-center gap-2 cursor-pointer border-2 hover:scale-105 transition-all duration-200 min-h-[48px] ${
+                          highContrast 
+                            ? "bg-black text-yellow-400 border-yellow-400" 
+                            : "border-white/80 text-white hover:bg-white hover:text-stone-900"
+                        }`}
+                        aria-label="Ver Modelos de Persianas no Catálogo"
+                      >
+                        <Eye className="w-4 h-4 shrink-0" />
+                        <span>Ver modelos</span>
+                      </button>
+                    </div>
+
                   </div>
- 
                 </div>
               </div>
-
             </div>
           );
         })}
-      </div>
 
-      {/* Large Tactical Navigation Arrows (52x52px) - Hidden on mobile to keep screen elegant & clean */}
-      <button
-        onClick={handlePrev}
-        className={`hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 z-20 w-14 h-14 rounded-full items-center justify-center border-2 shadow-xl hover:scale-105 active:scale-95 transition-transform duration-200 cursor-pointer ${
-          highContrast 
-            ? "bg-yellow-400 text-black border-black" 
-            : "bg-white/90 hover:bg-white text-stone-900 border-stone-200"
-        }`}
-        aria-label="Slide Anterior"
-        id="btn-hero-prev"
-      >
-        <ChevronLeft className="w-8 h-8" />
-      </button>
+        {/* Carousel Navigation Arrows - Hidden on mobile */}
+        <button
+          onClick={handlePrev}
+          className="hidden md:flex absolute left-4 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/40 hover:bg-black/70 text-white items-center justify-center transition-colors cursor-pointer border border-white/20"
+          aria-label="Slide anterior"
+        >
+          <ChevronLeft className="w-6 h-6" />
+        </button>
 
-      <button
-        onClick={handleNext}
-        className={`hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 z-20 w-14 h-14 rounded-full items-center justify-center border-2 shadow-xl hover:scale-105 active:scale-95 transition-transform duration-200 cursor-pointer ${
-          highContrast 
-            ? "bg-yellow-400 text-black border-black" 
-            : "bg-white/90 hover:bg-white text-stone-900 border-stone-200"
-        }`}
-        aria-label="Próximo Slide"
-        id="btn-hero-next"
-      >
-        <ChevronRight className="w-8 h-8" />
-      </button>
+        <button
+          onClick={handleNext}
+          className="hidden md:flex absolute right-4 top-1/2 -translate-y-1/2 z-30 w-11 h-11 rounded-full bg-black/40 hover:bg-black/70 text-white items-center justify-center transition-colors cursor-pointer border border-white/20"
+          aria-label="Próximo slide"
+        >
+          <ChevronRight className="w-6 h-6" />
+        </button>
 
-      {/* Sophisticated Segmented Progress Bar Indicators at the Bottom */}
-      <div 
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-3.5 w-full max-w-[280px] px-4 justify-center"
-        role="tablist"
-        aria-label="Navegação elegante por progresso"
-      >
-        {HERO_SLIDES.map((_, idx) => {
-          const isActive = idx === currentSlide;
-          return (
+        {/* Indicators positioned clearly below action buttons */}
+        <div className="absolute bottom-3 md:bottom-6 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2.5 bg-black/50 px-4 py-2 rounded-full backdrop-blur-sm border border-white/10">
+          {HERO_SLIDES.map((_, idx) => (
             <button
               key={idx}
-              role="tab"
-              aria-selected={isActive}
-              aria-label={`Ir para Slide ${idx + 1}`}
               onClick={() => setCurrentSlide(idx)}
-              className="flex-1 py-2 group cursor-pointer focus:outline-none"
-              id={`btn-hero-progress-${idx}`}
-            >
-              {/* Outer track line */}
-              <div className="h-[3px] w-full bg-white/20 rounded-full overflow-hidden transition-colors group-hover:bg-white/40">
-                {/* Active fill with smooth transition */}
-                {isActive ? (
-                  <motion.div
-                    key={`${idx}-${isPlaying}`} // Resets animation on slide change
-                    initial={{ width: "0%" }}
-                    animate={{ width: isPlaying ? "100%" : "0%" }}
-                    transition={{ duration: isPlaying ? 7 : 0, ease: "linear" }}
-                    className={`h-full rounded-full ${
-                      highContrast ? "bg-yellow-400" : "bg-brand-blue"
-                    }`}
-                  />
-                ) : (
-                  <div 
-                    className={`h-full rounded-full transition-all duration-300 ${
-                      idx < currentSlide 
-                        ? highContrast ? "bg-yellow-400" : "bg-brand-blue" 
-                        : "bg-transparent"
-                    }`}
-                    style={{ width: idx < currentSlide ? "100%" : "0%" }}
-                  />
-                )}
-              </div>
-            </button>
-          );
-        })}
+              className={`h-2.5 rounded-full transition-all duration-300 cursor-pointer ${
+                idx === currentSlide ? "w-8 bg-brand-blue" : "w-2.5 bg-white/50 hover:bg-white"
+              }`}
+              aria-label={`Ir para slide ${idx + 1}`}
+            />
+          ))}
+        </div>
       </div>
-
     </section>
   );
 }

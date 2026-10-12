@@ -125,6 +125,18 @@ export default function Header({
     }, 120);
   };
 
+  // Lock body scroll when mobile menu is open
+  useEffect(() => {
+    if (isMobileMenuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isMobileMenuOpen]);
+
   return (
     <>
       {/* 1. ABOVE HEADER - TICKER / LETREIRO (SUPER ACCESSIBLE & CLICÁVEL) */}

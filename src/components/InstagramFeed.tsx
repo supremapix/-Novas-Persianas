@@ -38,26 +38,18 @@ export default function InstagramFeed({ highContrast }: InstagramFeedProps) {
           transition={{ duration: 0.6 }}
           className="text-center max-w-2xl mx-auto mb-10 flex flex-col items-center"
         >
-          {/* Instagram Badge */}
-          <div 
-            className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-mono font-bold tracking-wider mb-4 shadow-sm ${
-              highContrast 
-                ? "bg-yellow-400 text-black border border-black" 
-                : "bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 text-white"
-            }`}
-          >
-            <Instagram size={14} className="shrink-0" />
-            <span>SOCIAL REAL {profileHandle}</span>
+          {/* Instagram Eyebrow */}
+          <div className="mb-4">
+            <span className="border-l-2 border-brand-blue pl-2 text-xs font-bold uppercase tracking-wider text-brand-blue">
+              SOCIAL FEED @NOVASPERSIANAS
+            </span>
           </div>
 
           {/* Main Title */}
-          <h3 className={`text-2xl md:text-4xl font-black uppercase tracking-tight mb-3 font-display ${
+          <h3 className={`text-2xl md:text-4xl font-black tracking-tight mb-3 font-display ${
             highContrast ? "text-yellow-300" : "text-stone-900"
           }`}>
-            Siga-nos no Instagram • {" "}
-            <span className={highContrast ? "text-white underline decoration-yellow-400" : "text-transparent bg-clip-text bg-gradient-to-r from-pink-600 via-purple-600 to-indigo-600 font-extrabold"}>
-              {profileHandle}
-            </span>
+            Bastidores no Instagram
           </h3>
 
           {/* Subtitle / Description */}
