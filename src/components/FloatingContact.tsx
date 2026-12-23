@@ -100,7 +100,7 @@ export default function FloatingContact({ highContrast }: FloatingContactProps) 
 
         {/* 3. PERSISTENT FLOATING WHATSAPP BUTTON WITH PULSE EFFECT */}
         <a
-          href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+          href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
           target="_blank"
           rel="noopener noreferrer"
           className="relative group cursor-pointer"
@@ -121,13 +121,13 @@ export default function FloatingContact({ highContrast }: FloatingContactProps) 
 
           {/* Text tooltip for hover on desktop */}
           <span className="absolute right-18 top-1/2 -translate-y-1/2 bg-brand-dark text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-xl border border-slate-800 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none hidden md:inline">
-            Falar no WhatsApp (41) 99550-7310
+            Falar no WhatsApp (41) 99931-1491
           </span>
         </a>
 
         {/* 4. PERSISTENT FLOATING CALL NOW (LIGAR AGORA) BUTTON WITH PULSE EFFECT */}
         <a
-          href="tel:+5541995507310"
+          href="tel:+5541999311491"
           className="relative group cursor-pointer"
           aria-label="Ligar agora para o Celular / WhatsApp"
           id="btn-floating-call-now"
@@ -146,7 +146,7 @@ export default function FloatingContact({ highContrast }: FloatingContactProps) 
 
           {/* Text tooltip for hover on desktop */}
           <span className="absolute right-18 top-1/2 -translate-y-1/2 bg-brand-dark text-white text-xs font-bold px-3.5 py-2 rounded-xl shadow-xl border border-slate-800 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none hidden md:inline">
-            Ligar Agora (Celular): (41) 99550-7310
+            Ligar Agora (Celular): (41) 99931-1491
           </span>
         </a>
 
@@ -290,11 +290,11 @@ export default function FloatingContact({ highContrast }: FloatingContactProps) 
        {/* LEFT-SIDE FLOATING WHATSAPP CATALOG BUTTON */}
       <div className="fixed bottom-6 left-6 z-40 flex flex-col gap-3.5 items-start">
         <a
-          href="https://wa.me/c/554195507310"
+          href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20receber%20o%20cat%C3%A1logo%20de%20persianas."
           target="_blank"
           rel="noopener noreferrer"
           className="relative group cursor-pointer"
-          aria-label="Ver nosso Catálogo de Persianas no WhatsApp"
+          aria-label="Solicitar nosso Catálogo de Persianas no WhatsApp"
           id="btn-floating-catalog-left"
         >
           {/* Breathing background circle pulse */}

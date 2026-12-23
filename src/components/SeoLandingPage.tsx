@@ -27,9 +27,9 @@ export default function SeoLandingPage({ highContrast, route, onNavigateHome, se
 
   const getWhatsAppLink = (productName: string) => {
     const text = encodeURIComponent(
-      `Olá! Vi a página de *${data.title}* no seu site e gostaria de agendar um orçamento para: *${productName}*`
+      `Olá! Vim do anúncio da Suprema Mídia e, sobre *${data.title}*, gostaria de agendar um orçamento para: *${productName}*`
     );
-    return `https://api.whatsapp.com/send/?phone=5541995507310&text=${text}`;
+    return `https://api.whatsapp.com/send/?phone=5541999311491&text=${text}`;
   };
 
   return (
@@ -192,8 +192,8 @@ export default function SeoLandingPage({ highContrast, route, onNavigateHome, se
 
               <div className="flex flex-col gap-3">
                 <a
-                  href={`https://api.whatsapp.com/send/?phone=5541995507310&text=${encodeURIComponent(
-                    `Olá! Vi a página de *${data.title}* no Google e gostaria de agendar uma medição técnica grátis em minha casa.`
+                  href={`https://api.whatsapp.com/send/?phone=5541999311491&text=${encodeURIComponent(
+                    `Olá! Vim do anúncio da Suprema Mídia e, sobre *${data.title}*, gostaria de agendar uma medição técnica grátis em minha casa.`
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"

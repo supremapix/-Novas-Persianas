@@ -306,7 +306,7 @@ export function generateVenezianaFaq(route: string): Array<{ q: string; a: strin
     },
     {
       q: "Como posso entrar em contato rápido para agendar uma visita técnica gratuita com a Nova's?",
-      a: "Entrar em contato com nossa central de atendimento humanizada é extremamente rápido, fácil e prático. Você pode nos ligar diretamente em nosso telefone fixo destacado **(41) 3278-8598** ou falar de forma instantânea com nossa equipe comercial através do WhatsApp oficial **(41) 99550-7310**. Se preferir uma experiência presencial completa de alto padrão, visite o nosso Showroom físico localizado no bairro Hauer, na **Rua Frei Henrique de Coimbra, 1750, Curitiba**, onde contamos com estacionamento privativo privativo, café quente e uma ampla gama de modelos em tamanho real para teste de acionamentos."
+      a: "Entrar em contato com nossa central de atendimento humanizada é extremamente rápido, fácil e prático. Você pode nos ligar diretamente em nosso telefone destacado **(41) 99931-1491** ou falar de forma instantânea com nossa equipe comercial através do WhatsApp oficial **(41) 99931-1491**. Se preferir uma experiência presencial completa de alto padrão, visite o nosso Showroom físico localizado no bairro Hauer, na **Rua Frei Henrique de Coimbra, 1750, Curitiba**, onde contamos com estacionamento privativo privativo, café quente e uma ampla gama de modelos em tamanho real para teste de acionamentos."
     }
   ];
 }
@@ -511,7 +511,7 @@ export function generateVenezianaBodyText(route: string, title: string, subtitle
       Atendemos com a mesma pontualidade britânica, consultoria gratuita com catálogo físico em domicílio e equipe técnica de instalação motorizada própria toda a grande Curitiba e os municípios da Região Metropolitana de Curitiba (RMC), englobando cidades vizinhas como São José dos Pinhais (SJP), Pinhais, Colombo, Araucária, Almirante Tamandaré, Campo Largo, Quatro Barras e Piraquara. Proporcionamos uma garantia de fábrica estendida líder de mercado de até 5 anos em motorizações automáticas e até 2 anos contra falhas de fabricação e material de cortinas e persianas, além de 1 ano de assistência de instalação.
     </p>
     <p>
-      Não deixe de valorizar o seu lar com o que há de mais elegante, seguro e resistente em proteção solar externa e venezianas. Entre em contato com a Nova's Persianas de forma instantânea agora mesmo ligando diretamente no telefone fixo destacado **(41) 3278-8598** ou mande uma mensagem pelo WhatsApp oficial **(41) 99550-7310** para conversar com nosso especialista técnico e agendar a sua visita de medição eletrônica a laser gratuita em domicílio e sem qualquer taxa ou compromisso de compra!
+      Não deixe de valorizar o seu lar com o que há de mais elegante, seguro e resistente em proteção solar externa e venezianas. Entre em contato com a Nova's Persianas de forma instantânea agora mesmo ligando diretamente no telefone destacado **(41) 99931-1491** ou mande uma mensagem pelo WhatsApp oficial **(41) 99931-1491** para conversar com nosso especialista técnico e agendar a sua visita de medição eletrônica a laser gratuita em domicílio e sem qualquer taxa ou compromisso de compra!
     </p>
   `;
 

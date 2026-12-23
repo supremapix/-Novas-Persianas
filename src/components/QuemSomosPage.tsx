@@ -272,7 +272,7 @@ export default function QuemSomosPage({ highContrast, onNavigateHome }: QuemSomo
             Nossa equipe técnica vai até sua residência ou empresa em Curitiba e Região Metropolitana para realizar uma consultoria e tirar as medidas com precisão milimétrica. Totalmente de graça!
           </p>
           <a
-            href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%20agendar%20uma%20visita%20técnica%3A%2A"
+            href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20agendar%20uma%20visita%20t%C3%A9cnica."
             target="_blank"
             rel="noopener noreferrer"
             className={`inline-flex items-center gap-2 px-6 py-3 rounded-xl font-extrabold text-[11px] tracking-wider shadow-md hover:scale-105 transition-transform duration-200 cursor-pointer uppercase ${

@@ -39,16 +39,14 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
     e.preventDefault();
     setIsSubmitting(true);
     
-    // Simulate API request
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSuccess(true);
-    }, 1200);
+    window.open(getWhatsAppSubmitLink(), "_blank", "noopener,noreferrer");
+    setIsSubmitting(false);
+    setIsSuccess(true);
   };
 
   const getWhatsAppSubmitLink = () => {
-    const text = `Olá! Enviei uma mensagem pelo formulário de contato:\n\n*Nome:* ${formData.nome}\n*Telefone:* ${formData.telefone}\n*E-mail:* ${formData.email}\n*Interesse:* ${formData.interesse}\n*Mensagem:* ${formData.mensagem}`;
-    return `https://api.whatsapp.com/send/?phone=5541995507310&text=${encodeURIComponent(text)}`;
+    const text = `Olá! Vim do anúncio da Suprema Mídia e gostaria de atendimento:\n\n*Nome:* ${formData.nome}\n*Telefone:* ${formData.telefone}\n*E-mail:* ${formData.email}\n*Interesse:* ${formData.interesse}\n*Mensagem:* ${formData.mensagem}`;
+    return `https://api.whatsapp.com/send/?phone=5541999311491&text=${encodeURIComponent(text)}`;
   };
 
   return (
@@ -111,9 +109,9 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
               </h2>
               
               <div className="flex flex-col gap-5">
-                {/* Telefone Fixo (Destaque) */}
+                {/* Telefone principal (Destaque) */}
                 <a 
-                  href="tel:+554132788598" 
+                  href="tel:+5541999311491"
                   className={`flex items-start gap-4 p-3 rounded-xl hover:scale-[1.01] transition-all bg-brand-blue/10 border border-brand-blue/30 ${
                     highContrast ? "hover:bg-stone-900" : "hover:bg-brand-blue/5"
                   }`}
@@ -124,32 +122,14 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
                     <Phone size={18} />
                   </div>
                   <div>
-                    <span className="block text-xs text-brand-blue font-black uppercase tracking-wider">Telefone Fixo</span>
-                    <span className="text-lg font-black text-slate-950 dark:text-white">(41) 3278-8598</span>
-                  </div>
-                </a>
-
-                {/* Phone */}
-                <a 
-                  href="tel:+5541995507310" 
-                  className={`flex items-start gap-4 p-2 rounded-lg hover:scale-[1.01] transition-transform ${
-                    highContrast ? "hover:bg-stone-900" : "hover:bg-stone-50"
-                  }`}
-                >
-                  <div className={`p-2.5 rounded-xl ${
-                    highContrast ? "bg-yellow-400 text-black" : "bg-brand-blue/10 text-brand-blue"
-                  }`}>
-                    <Phone size={18} />
-                  </div>
-                  <div>
-                    <span className="block text-xs text-stone-400 font-semibold uppercase">Telefone Principal</span>
-                    <span className="text-base font-bold">(41) 99550-7310</span>
+                    <span className="block text-xs text-brand-blue font-black uppercase tracking-wider">Ligar agora</span>
+                    <span className="text-lg font-black text-slate-950 dark:text-white">(41) 99931-1491</span>
                   </div>
                 </a>
 
                 {/* WhatsApp */}
                 <a 
-                  href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A" 
+                  href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
                   target="_blank"
                   rel="noopener noreferrer"
                   className={`flex items-start gap-4 p-2 rounded-lg hover:scale-[1.01] transition-transform ${
@@ -161,13 +141,13 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
                   </div>
                   <div>
                     <span className="block text-xs text-stone-400 font-semibold uppercase">WhatsApp Consultores</span>
-                    <span className="text-base font-bold">(41) 99550-7310</span>
+                    <span className="text-base font-bold">(41) 99931-1491</span>
                   </div>
                 </a>
 
                 {/* Email */}
                 <a 
-                  href="mailto:contato@novaspersianascuritiba.com.br" 
+                  href="mailto:contato@rvmpersianaspr.com.br"
                   className={`flex items-start gap-4 p-2 rounded-lg hover:scale-[1.01] transition-transform ${
                     highContrast ? "hover:bg-stone-900" : "hover:bg-stone-50"
                   }`}
@@ -178,7 +158,7 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
                   <div>
                     <span className="block text-xs text-stone-400 font-semibold uppercase">E-mail Comercial</span>
                     <span className="text-sm font-bold truncate block max-w-[240px] sm:max-w-none">
-                      contato@novaspersianascuritiba.com.br
+                      contato@rvmpersianaspr.com.br
                     </span>
                   </div>
                 </a>
@@ -376,7 +356,7 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
                       ) : (
                         <>
                           <Send size={14} />
-                          <span>Enviar Mensagem</span>
+                          <span>Continuar no WhatsApp</span>
                         </>
                       )}
                     </button>
@@ -394,12 +374,12 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
                       <h2 className={`text-2xl font-black uppercase tracking-tight mb-2 ${
                         highContrast ? "text-yellow-300" : "text-stone-900"
                       }`}>
-                        Mensagem Enviada!
+                        Mensagem preparada!
                       </h2>
                       <p className={`text-sm leading-relaxed max-w-sm ${
                         highContrast ? "text-stone-200" : "text-stone-500 font-semibold"
                       }`}>
-                        Obrigado, {formData.nome}! Suas informações foram recebidas com sucesso e um consultor entrará em contato em breve.
+                        Obrigado, {formData.nome}! Confirme o envio no WhatsApp para que nossa equipe receba seu pedido.
                       </p>
                     </div>
 
@@ -412,7 +392,7 @@ export default function ContatoPage({ highContrast, onNavigateHome }: ContatoPag
                         className="w-full py-3.5 px-4 bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-xs tracking-widest uppercase rounded-xl flex items-center justify-center gap-2 shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all min-h-[44px]"
                       >
                         <MessageSquare size={16} />
-                        <span>Acelerar Atendimento via WhatsApp</span>
+                        <span>Abrir WhatsApp para enviar</span>
                       </a>
 
                       <button

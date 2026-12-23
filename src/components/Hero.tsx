@@ -110,7 +110,7 @@ export default function Hero({ highContrast }: HeroProps) {
 
                     <div className="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3.5 w-full max-w-sm sm:max-w-none mx-auto">
                       <a
-                        href={slide.secondaryLink || "https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20gostaria%20de%20um%20orçamento"}
+                        href={slide.secondaryLink || "https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."}
                         target="_blank"
                         rel="noopener noreferrer"
                         className={`w-full sm:w-auto px-6 py-3.5 rounded-lg font-bold text-sm tracking-wide shadow-lg flex items-center justify-center gap-2 hover:scale-105 transition-all duration-200 min-h-[48px] ${

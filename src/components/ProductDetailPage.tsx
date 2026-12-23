@@ -66,13 +66,13 @@ export default function ProductDetailPage({
   // Pre-fill WhatsApp URL
   const getWhatsAppLink = () => {
     const text = encodeURIComponent(
-      `Olá! Estava navegando na página da *${product.name}* no seu site e gostaria de um orçamento personalizado!\n\n` +
+      `Olá! Vim do anúncio da Suprema Mídia e gostaria de um orçamento personalizado para *${product.name}*!\n\n` +
       `*Meus Dados:*\n` +
       `• Nome: ${formData.nome || "Não informado"}\n` +
       `• Contato: ${formData.telefone || "Não informado"}\n` +
       `• Dúvida/Pedido: ${formData.mensagem}`
     );
-    return `https://api.whatsapp.com/send/?phone=5541995507310&text=${text}`;
+    return `https://api.whatsapp.com/send/?phone=5541999311491&text=${text}`;
   };
 
   const handleFormSubmit = (e: React.FormEvent) => {
@@ -370,7 +370,7 @@ export default function ProductDetailPage({
                           required
                           value={formData.telefone}
                           onChange={handleInputChange}
-                          placeholder="Ex: (41) 99550-7310"
+                          placeholder="(DD) 00000-0000"
                           className="px-4 py-3 bg-slate-900 border border-slate-800 rounded-xl text-sm focus:border-brand-blue focus:outline-none transition-colors text-white placeholder-slate-500"
                         />
                       </div>
@@ -395,11 +395,11 @@ export default function ProductDetailPage({
                     <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between mt-2 pt-2 border-t border-slate-800/60">
                       {/* Call direct button */}
                       <a 
-                        href="tel:+5541995507310"
+                        href="tel:+5541999311491"
                         className="flex items-center justify-center gap-1.5 text-xs text-slate-300 font-bold hover:text-amber-400 transition-colors"
                       >
                         <Phone className="w-3.5 h-3.5" />
-                        <span>Prefere ligar? (41) 99550-7310</span>
+                        <span>Prefere ligar? (41) 99931-1491</span>
                       </a>
 
                       <button

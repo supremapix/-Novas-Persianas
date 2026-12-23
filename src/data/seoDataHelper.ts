@@ -21,7 +21,7 @@ export function getSEOData(activePage: string) {
     canonical = "https://www.novaspersianascuritiba.com.br/sobre";
   } else if (cleanPage === "contato") {
     title = "Fale Conosco | Nova's Persianas Curitiba - Agende Medição Gratuita";
-    description = "Entre em contato conosco e agende hoje mesmo a sua visita técnica com mostruários físicos em Curitiba. Telefone e WhatsApp: (41) 99550-7310.";
+    description = "Entre em contato conosco e agende hoje mesmo a sua visita técnica com mostruários físicos em Curitiba. Telefone e WhatsApp: (41) 99931-1491.";
     canonical = "https://www.novaspersianascuritiba.com.br/contato";
   } else if (cleanPage === "mapa-do-site") {
     title = "Mapa do Site | Nova's Persianas Curitiba - Navegação Estruturada";
@@ -53,8 +53,8 @@ export function getSEOData(activePage: string) {
       "height": "2340"
     },
     "image": "https://scontent.fbfh15-1.fna.fbcdn.net/v/t39.30808-6/648959460_863100380114830_786683706665261508_n.jpg?stp=dst-jpg_tt6&cstp=mx1080x2340&ctp=s1080x2340&_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFXI1kAWI4sZxK8lFAGtC5bPrwGqdIyTYw-vAap0jJNjN4bpEC-qY8xX26pdfWNzTLvChSUddKgvju-qcLATn4i&_nc_ohc=VzlnOesbaNEQ7kNvwEAKwMe&_nc_oc=AdoQ_Pdg8_rCFwnSHrTHOjC96hYPuvfoQ8v5sOqsfvLdUjNyR0DFkF0_teucOb_02VABoli6_zWp7qz1Ywuuz2dH&_nc_zt=23&_nc_ht=scontent.fbfh15-1.fna&_nc_gid=yxj8pZ1GplcKklaL01qizw&_nc_ss=7b2a8&oh=00_AQBstcjvky5YYZRv7K28_o9ZfM4dMHHmm3t93AzAiPDPqA&oe=6A4C620F",
-    "telephone": "+55-41-99550-7310",
-    "email": "contato@novaspersianascuritiba.com.br",
+    "telephone": "+5541999311491",
+    "email": "contato@rvmpersianaspr.com.br",
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
@@ -129,7 +129,8 @@ export function getSEOData(activePage: string) {
     },
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "+55-41-99550-7310",
+      "telephone": "+5541999311491",
+      "email": "contato@rvmpersianaspr.com.br",
       "contactType": "customer service",
       "areaServed": "BR",
       "availableLanguage": ["Portuguese"]
@@ -188,7 +189,8 @@ export function getSEOData(activePage: string) {
     "provider": {
       "@type": "LocalBusiness",
       "name": "Nova's Persianas",
-      "telephone": "+55-41-99550-7310",
+      "telephone": "+5541999311491",
+      "email": "contato@rvmpersianaspr.com.br",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "R. Frei Henrique de Coimbra, 1750",

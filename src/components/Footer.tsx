@@ -327,11 +327,11 @@ export default function Footer({
             <ul className="flex flex-col gap-3 text-base font-semibold">
               <li>
                 <a 
-                  href="https://wa.me/c/554195507310" 
+                  href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20receber%20o%20cat%C3%A1logo%20de%20persianas."
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="hover:underline focus:underline text-emerald-400 hover:text-emerald-300 font-extrabold min-h-[40px] flex items-center gap-1.5"
-                  title="Acessar o Catálogo de Persianas no WhatsApp"
+                  title="Solicitar o Catálogo de Persianas no WhatsApp"
                 >
                   <BookOpen className="w-4 h-4 text-emerald-400 shrink-0" />
                   <span>Catálogo no WhatsApp</span>
@@ -339,7 +339,7 @@ export default function Footer({
               </li>
               <li>
                 <a 
-                  href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A%20solicitar%20um%20or%C3%A7amento" 
+                  href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
                   target="_blank" 
                   rel="noopener noreferrer" 
                   className="hover:underline focus:underline text-stone-300 hover:text-white min-h-[40px] flex items-center"
@@ -398,49 +398,49 @@ export default function Footer({
               
               {/* Telefone Principal */}
               <a 
-                href="tel:+5541995507310" 
+                href="tel:+5541999311491"
                 className="group flex items-center gap-3 text-stone-300 hover:text-amber-400 transition-all p-2 rounded-xl bg-amber-500/10 border border-amber-500/25 hover:bg-stone-800/40 focus:outline-none focus:ring-2 focus:ring-amber-500"
                 title="Ligar para o Celular"
-                aria-label="Ligar para o celular (41) 99550-7310"
+                aria-label="Ligar para o celular (41) 99931-1491"
               >
                 <div className="w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-400 group-hover:bg-amber-500 group-hover:text-slate-950 transition-all">
                   <Phone className="w-5 h-5 shrink-0 animate-pulse" />
                 </div>
                 <div className="flex flex-col">
                   <span className="text-xs text-amber-400 font-black uppercase tracking-wider">Telefone Principal (Destaque)</span>
-                  <span className="text-lg font-black text-white group-hover:underline leading-tight">(41) 99550-7310</span>
+                  <span className="text-lg font-black text-white group-hover:underline leading-tight">(41) 99931-1491</span>
                 </div>
               </a>
 
               {/* Phone Click */}
               <a 
-                href="tel:+5541995507310" 
+                href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer"
                 className="group flex items-center gap-3 text-stone-300 hover:text-brand-blue transition-colors p-1.5 rounded-xl hover:bg-stone-800/40 focus:outline-none focus:ring-2 focus:ring-brand-blue"
-                title="Ligar para Nova's Persianas"
-                aria-label="Ligar para o telefone (41) 99550-7310"
+                title="Falar pelo WhatsApp"
+                aria-label="Falar pelo WhatsApp (41) 99931-1491"
               >
                 <div className="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center text-brand-blue group-hover:bg-brand-blue group-hover:text-white transition-all">
-                  <Phone className="w-5 h-5 shrink-0 animate-pulse" />
+                  <MessageSquare className="w-5 h-5 shrink-0 animate-pulse" />
                 </div>
                 <div className="flex flex-col">
-                  <span className="text-xs text-stone-400 font-bold uppercase tracking-wider">Telefone & WhatsApp</span>
-                  <span className="text-lg font-extrabold text-white group-hover:underline">(41) 99550-7310</span>
+                  <span className="text-xs text-stone-400 font-bold uppercase tracking-wider">WhatsApp</span>
+                  <span className="text-lg font-extrabold text-white group-hover:underline">(41) 99931-1491</span>
                 </div>
               </a>
 
               {/* Email Click */}
               <a 
-                href="mailto:contato@novaspersianascuritiba.com.br" 
+                href="mailto:contato@rvmpersianaspr.com.br"
                 className="group flex items-center gap-3 text-stone-300 hover:text-brand-blue transition-colors p-1.5 rounded-xl hover:bg-stone-800/40 focus:outline-none focus:ring-2 focus:ring-brand-blue"
-                title="Enviar e-mail para contato@novaspersianascuritiba.com.br"
-                aria-label="Enviar e-mail para contato@novaspersianascuritiba.com.br"
+                title="Enviar e-mail para contato@rvmpersianaspr.com.br"
+                aria-label="Enviar e-mail para contato@rvmpersianaspr.com.br"
               >
                 <div className="w-10 h-10 rounded-full bg-sky-500/10 flex items-center justify-center text-sky-400 group-hover:bg-sky-500 group-hover:text-white transition-all">
                   <Mail className="w-5 h-5 shrink-0" />
                 </div>
                 <div className="flex flex-col overflow-hidden">
                   <span className="text-xs text-stone-400 font-bold uppercase tracking-wider">E-mail Comercial</span>
-                  <span className="text-sm font-extrabold text-white group-hover:underline truncate">contato@novaspersianascuritiba.com.br</span>
+                  <span className="text-sm font-extrabold text-white group-hover:underline truncate">contato@rvmpersianaspr.com.br</span>
                 </div>
               </a>
 
