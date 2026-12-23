@@ -17,9 +17,9 @@ interface ServicesProps {
 export default function Services({ highContrast }: ServicesProps) {
   const getWhatsAppServiceLink = (serviceName: string) => {
     const text = encodeURIComponent(
-      `Olá, achei seu site no *Google* e *gostaria de:* solicitar o serviço de: *${serviceName}*`
+      `Olá! Vim do anúncio da Suprema Mídia e gostaria de solicitar o serviço de: *${serviceName}*`
     );
-    return `https://api.whatsapp.com/send/?phone=5541995507310&text=${text}`;
+    return `https://api.whatsapp.com/send/?phone=5541999311491&text=${text}`;
   };
 
   return (

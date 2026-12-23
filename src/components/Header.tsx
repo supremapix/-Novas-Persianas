@@ -153,32 +153,32 @@ export default function Header({
           <div className="marquee-content gap-12 text-xs md:text-sm font-bold tracking-wide">
             {/* Element group 1 */}
             <a 
-              href="tel:+5541995507310" 
+              href="tel:+5541999311491"
               className="inline-flex items-center gap-2 hover:text-brand-blue focus:text-brand-blue focus:underline hover:underline transition-colors focus:outline-none"
               title="Ligar para Nova's Persianas"
             >
               <Phone className="w-4 h-4 text-brand-blue shrink-0" />
-              <span>CELULAR: (41) 99550-7310</span>
+              <span>CELULAR: (41) 99931-1491</span>
             </a>
             <span className="text-slate-600 font-normal shrink-0">•</span>
             <a 
-              href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A" 
+              href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
               target="_blank" 
               rel="noopener noreferrer" 
               className="inline-flex items-center gap-2 hover:text-emerald-400 focus:text-emerald-400 focus:underline hover:underline transition-colors focus:outline-none"
               title="Falar no WhatsApp"
             >
               <MessageSquare className="w-4 h-4 text-emerald-500 shrink-0" />
-              <span>WHATSAPP: (41) 99550-7310</span>
+              <span>WHATSAPP: (41) 99931-1491</span>
             </a>
             <span className="text-slate-600 font-normal shrink-0">•</span>
             <a 
-              href="mailto:contato@novaspersianascuritiba.com.br" 
+              href="mailto:contato@rvmpersianaspr.com.br"
               className="inline-flex items-center gap-2 hover:text-brand-blue focus:text-brand-blue focus:underline hover:underline transition-colors focus:outline-none"
               title="Enviar um e-mail"
             >
               <Mail className="w-4 h-4 text-sky-400 shrink-0" />
-              <span>E-MAIL: contato@novaspersianascuritiba.com.br</span>
+              <span>E-MAIL: contato@rvmpersianaspr.com.br</span>
             </a>
             <span className="text-slate-600 font-normal shrink-0">•</span>
             <a 
@@ -197,32 +197,32 @@ export default function Header({
           <div className="marquee-content gap-12 text-xs md:text-sm font-bold tracking-wide" aria-hidden="true">
             {/* Element group 2 for seamless loop */}
             <a 
-              href="tel:+5541995507310" 
+              href="tel:+5541999311491"
               className="inline-flex items-center gap-2 hover:text-brand-blue focus:text-brand-blue focus:underline hover:underline transition-colors focus:outline-none"
               tabIndex={-1}
             >
               <Phone className="w-4 h-4 text-brand-blue shrink-0" />
-              <span>CELULAR: (41) 99550-7310</span>
+              <span>CELULAR: (41) 99931-1491</span>
             </a>
             <span className="text-slate-600 font-normal shrink-0">•</span>
             <a 
-              href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A" 
+              href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
               target="_blank" 
               rel="noopener noreferrer" 
               className="inline-flex items-center gap-2 hover:text-emerald-400 focus:text-emerald-400 focus:underline hover:underline transition-colors focus:outline-none"
               tabIndex={-1}
             >
               <MessageSquare className="w-4 h-4 text-emerald-500 shrink-0" />
-              <span>WHATSAPP: (41) 99550-7310</span>
+              <span>WHATSAPP: (41) 99931-1491</span>
             </a>
             <span className="text-slate-600 font-normal shrink-0">•</span>
             <a 
-              href="mailto:contato@novaspersianascuritiba.com.br" 
+              href="mailto:contato@rvmpersianaspr.com.br"
               className="inline-flex items-center gap-2 hover:text-brand-blue focus:text-brand-blue focus:underline hover:underline transition-colors focus:outline-none"
               tabIndex={-1}
             >
               <Mail className="w-4 h-4 text-sky-400 shrink-0" />
-              <span>E-MAIL: contato@novaspersianascuritiba.com.br</span>
+              <span>E-MAIL: contato@rvmpersianaspr.com.br</span>
             </a>
             <span className="text-slate-600 font-normal shrink-0">•</span>
             <a 
@@ -462,7 +462,7 @@ export default function Header({
                   <div className="col-span-3 bg-slate-900/60 p-3 rounded-xl mt-1 flex justify-between items-center text-[11px] border border-slate-800">
                     <span className="font-semibold text-slate-400">Dúvidas sobre o melhor modelo ou medições? Chame no WhatsApp.</span>
                     <a 
-                      href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+                      href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-brand-blue font-bold hover:underline flex items-center gap-1 cursor-pointer"
@@ -564,12 +564,12 @@ export default function Header({
 
             {/* Catálogo */}
             <a
-              href="https://wa.me/c/554195507310"
+              href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20receber%20o%20cat%C3%A1logo%20de%20persianas."
               target="_blank"
               rel="noopener noreferrer"
               className="xl:px-1.5 xl:py-1.5 2xl:px-3 2xl:py-2 font-black text-emerald-400 hover:text-emerald-300 focus:text-emerald-300 rounded-lg xl:text-xs 2xl:text-sm uppercase tracking-wider flex items-center gap-1 transition-colors cursor-pointer whitespace-nowrap"
-              aria-label="Ver Catálogo de Persianas no WhatsApp (abre em nova janela)"
-              title="Ver Catálogo de Persianas no WhatsApp"
+              aria-label="Solicitar Catálogo de Persianas no WhatsApp (abre em nova janela)"
+              title="Solicitar Catálogo de Persianas no WhatsApp"
             >
               <BookOpen className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
               <span>Catálogo</span>
@@ -604,7 +604,7 @@ export default function Header({
 
           <div className="hidden xl:flex items-center xl:gap-1.5 2xl:gap-2.5 shrink-0">
             <a
-              href="tel:+5541995507310"
+              href="tel:+5541999311491"
               className={`xl:px-2.5 xl:py-1.5 2xl:px-4 2xl:py-2 rounded-xl font-black xl:text-[11px] 2xl:text-[12px] tracking-wider flex items-center gap-1 hover:scale-105 active:scale-95 transition-all duration-200 shadow-md border-2 whitespace-nowrap shrink-0 ${
                 highContrast 
                   ? "bg-black text-yellow-400 border-yellow-400" 
@@ -612,13 +612,13 @@ export default function Header({
               }`}
               id="header-btn-celular"
               aria-label="Ligar para o Celular / WhatsApp"
-              title="Ligar para o Celular (41) 99550-7310"
+              title="Ligar para o Celular (41) 99931-1491"
             >
               <Phone className="w-3.5 h-3.5 animate-bounce shrink-0" />
-              <span>LIGAR: (41) 99550-7310</span>
+              <span>LIGAR: (41) 99931-1491</span>
             </a>
             <a
-              href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+              href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
               target="_blank"
               rel="noopener noreferrer"
               className={`xl:px-2.5 xl:py-1.5 2xl:px-4 2xl:py-2 rounded-xl font-extrabold xl:text-[11px] 2xl:text-[11px] tracking-wider flex items-center gap-1 hover:scale-105 active:scale-95 transition-all duration-200 shadow-md whitespace-nowrap shrink-0 ${
@@ -702,7 +702,7 @@ export default function Header({
               <div className="grid grid-cols-2 gap-2.5">
                 {/* 1. Orçamento WhatsApp */}
                 <a
-                  href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+                  href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex flex-col items-center justify-center p-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-center shadow-md active:scale-95 transition-all min-h-[72px] border border-emerald-500 cursor-pointer"
@@ -738,7 +738,7 @@ export default function Header({
 
                 {/* 4. Ligar Telefone */}
                 <a
-                  href="tel:+5541995507310"
+                  href="tel:+5541999311491"
                   className="flex flex-col items-center justify-center p-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-xl text-center shadow-md active:scale-95 transition-all min-h-[72px] border border-slate-700 cursor-pointer"
                   aria-label="Ligar por telefone"
                 >
@@ -914,11 +914,11 @@ export default function Header({
 
               {/* Catálogo no WhatsApp */}
               <a
-                href="https://wa.me/c/554195507310"
+                href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20receber%20o%20cat%C3%A1logo%20de%20persianas."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full text-left p-4 rounded-xl border-b border-slate-800 hover:bg-emerald-900/20 focus:bg-emerald-900/20 text-emerald-400 font-extrabold transition-colors min-h-[60px] flex items-center gap-3 cursor-pointer"
-                aria-label="Ver Catálogo de Persianas no WhatsApp"
+                aria-label="Solicitar Catálogo de Persianas no WhatsApp"
               >
                 <BookOpen className="w-5 h-5 text-emerald-400 shrink-0" />
                 <span>Catálogo no WhatsApp</span>
@@ -1000,7 +1000,7 @@ export default function Header({
             {/* Bottom Section - FIXED WHATSAPP BUTTON EM TELA MOBILE */}
             <div className="p-4 border-t border-slate-800 bg-slate-950 mt-auto">
               <a
-                href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+                href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-4 bg-brand-blue hover:bg-brand-blue-hover text-white font-extrabold text-lg rounded-xl shadow-lg flex items-center justify-center gap-2.5 transition-colors cursor-pointer min-h-[56px]"

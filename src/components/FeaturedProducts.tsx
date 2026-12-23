@@ -94,9 +94,9 @@ export default function FeaturedProducts({
   };
   const getWhatsAppLink = (productName: string) => {
     const text = encodeURIComponent(
-      `Olá, achei seu site no *Google* e *gostaria de:* saber mais sobre o modelo: *${productName}*`
+      `Olá! Vim do anúncio da Suprema Mídia e gostaria de saber mais sobre o modelo: *${productName}*`
     );
-    return `https://api.whatsapp.com/send/?phone=5541995507310&text=${text}`;
+    return `https://api.whatsapp.com/send/?phone=5541999311491&text=${text}`;
   };
 
   return (
@@ -158,16 +158,16 @@ export default function FeaturedProducts({
                 Catálogo Oficial
               </span>
               <h3 className="text-xl md:text-2xl font-black font-display tracking-tight">
-                Acesse nosso catálogo completo no WhatsApp
+                Solicite nosso catálogo completo no WhatsApp
               </h3>
               <p className="text-stone-300 text-sm mt-1 max-w-xl font-medium">
-                Conheça todas as variações de tecidos, cores e opções de motorização inteligente diretamente no catálogo oficial Nova's Persianas.
+                Conheça todas as variações de tecidos, cores e opções de motorização inteligente solicitando o catálogo oficial Nova's Persianas.
               </p>
             </div>
           </div>
 
           <a
-            href="https://wa.me/c/554195507310"
+            href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20receber%20o%20cat%C3%A1logo%20de%20persianas."
             target="_blank"
             rel="noopener noreferrer"
             className={`relative z-10 px-6 py-4 rounded-xl font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2.5 transition-all shadow-md shrink-0 hover:scale-105 active:scale-95 cursor-pointer min-h-[48px] ${
@@ -177,7 +177,7 @@ export default function FeaturedProducts({
             }`}
           >
             <BookOpen className="w-4 h-4" />
-            <span>Ver Catálogo Completo</span>
+            <span>Solicitar Catálogo Completo</span>
           </a>
         </div>
 

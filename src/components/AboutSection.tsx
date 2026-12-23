@@ -199,7 +199,7 @@ export default function AboutSection({ highContrast }: AboutSectionProps) {
 
             {/* Compact & Sophisticated CTA Button */}
             <a
-              href="https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+              href="https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
               target="_blank"
               rel="noopener noreferrer"
               className={`inline-flex items-center gap-1.5 px-6 py-2.5 rounded-xl font-extrabold text-[11px] tracking-wider shadow-md hover:scale-105 active:scale-95 transition-transform duration-200 cursor-pointer uppercase ${

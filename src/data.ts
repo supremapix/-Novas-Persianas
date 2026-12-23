@@ -36,7 +36,7 @@ export const HERO_SLIDES: CarouselSlide[] = [
     ctaText: "Ver catálogo de modelos",
     ctaLink: "#modelos",
     secondaryText: "Falar pelo WhatsApp",
-    secondaryLink: "https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+    secondaryLink: "https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
   },
   {
     id: 2,
@@ -44,7 +44,7 @@ export const HERO_SLIDES: CarouselSlide[] = [
     description: "Nossas persianas Tela Solar e Blackout reduzem até 90% do calor, protegem seus móveis contra raios UV e oferecem privacidade absoluta para seus ambientes.",
     image: "https://img.novaspersianascuritiba.com.br/novas-persianas-double-vision.webp",
     ctaText: "Agendar visita gratuita",
-    ctaLink: "https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+    ctaLink: "https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
   },
   {
     id: 3,
@@ -52,7 +52,7 @@ export const HERO_SLIDES: CarouselSlide[] = [
     description: "Conheça nossos modelos exclusivos Double Vision com bandô de acabamento em alumínio. Design que valoriza a arquitetura do seu lar.",
     image: "https://img.supremasite.com.br/persianas/translucidas-persiana.jpg",
     ctaText: "Solicitar orçamento",
-    ctaLink: "https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+    ctaLink: "https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
   },
   {
     id: 4,
@@ -60,7 +60,7 @@ export const HERO_SLIDES: CarouselSlide[] = [
     description: "Trabalhamos com matéria-prima de altíssima resistência e durabilidade. Peça uma demonstração de mostruário em sua residência gratuitamente.",
     image: "https://img.novaspersianascuritiba.com.br/novas-persianas-caixa-box.webp",
     ctaText: "Falar com consultor",
-    ctaLink: "https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+    ctaLink: "https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
   },
   {
     id: 5,
@@ -68,7 +68,7 @@ export const HERO_SLIDES: CarouselSlide[] = [
     description: "As melhores soluções sob medida para sua sala de estar, quarto ou escritório em Curitiba. Entrega e instalação ágeis garantidas.",
     image: "https://img.supremasite.com.br/persianas/blackout_rolo.jpg",
     ctaText: "Chamar no WhatsApp",
-    ctaLink: "https://api.whatsapp.com/send/?phone=5541995507310&text=Ol%C3%A1%2C%20achei%20seu%20site%20no%20%2AGoogle%2A%20e%20%2Agostaria%20de%3A%2A"
+    ctaLink: "https://api.whatsapp.com/send/?phone=5541999311491&text=Ol%C3%A1%21%20Vim%20do%20an%C3%BAncio%20da%20Suprema%20M%C3%ADdia%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento."
   }
 ];
 

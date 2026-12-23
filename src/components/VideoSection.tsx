@@ -150,8 +150,8 @@ export default function VideoSection({ activePage, highContrast }: VideoSectionP
   };
 
   // Contact links
-  const whatsAppUrl = `https://api.whatsapp.com/send/?phone=5541995507310&text=${encodeURIComponent(seoContent.whatsAppMsg)}`;
-  const phoneUrl = "tel:+554132788598";
+  const whatsAppUrl = `https://api.whatsapp.com/send/?phone=5541999311491&text=${encodeURIComponent("Olá! Vim do anúncio da Suprema Mídia. " + seoContent.whatsAppMsg.replace(/^Olá!\s*/, ""))}`;
+  const phoneUrl = "tel:+5541999311491";
 
   return (
     <section 
@@ -302,7 +302,7 @@ export default function VideoSection({ activePage, highContrast }: VideoSectionP
               id="video-phone-cta-btn"
             >
               <Phone className="w-5 h-5 shrink-0 text-brand-blue" />
-              <span>Ligar (41) 3278-8598</span>
+              <span>Ligar (41) 99931-1491</span>
             </a>
 
           </div>

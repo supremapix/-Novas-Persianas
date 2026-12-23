@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-const CACHE_NAME = "novas-persianas-v1";
+const CACHE_NAME = "novas-persianas-v2-contatos";
 const ASSETS_TO_CACHE = [
   "/",
   "/index.html",
